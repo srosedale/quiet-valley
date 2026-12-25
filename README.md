@@ -6,7 +6,7 @@
 2. Right-click the file and extract it.
 3. Open the **Install Quiet Valley** folder and double-click **Install Quiet Valley**. If you're asked whether to trust it, choose **Continue**.
 
-The game then appears in your Library in Gaming Mode, under Non-Steam. It updates itself: new versions download while you play and are used the next time you start. It also plays offline.
+The game then appears in your Library in Gaming Mode, under Non-Steam. It updates itself: new versions download while you play, and the first screen then offers **Update and restart**. It also plays offline.
 
 ---
 
